@@ -1,6 +1,6 @@
 import os
 
-TEXT = "Sorry it's late: my alarm quit, my bus ghosted me, and my laptop updated for six hours. I think they unionized."
+TEXT = "Sorry, my calendar sent the reminder to 2025 me. He swore he'd handle it. He did not."
 
 
 def main():
