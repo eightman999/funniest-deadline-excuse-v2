@@ -1,13 +1,13 @@
 import os
 
-TEXT = "Sorry, my calendar sent the reminder to 2025 me. He swore he'd handle it. He did not."
+EXCUSE = "Sorry it's late: my alarm quit, my bus ghosted me, and my laptop updated for six hours. I think they unionized."
 
 
-def main():
-    output_dir = os.environ.get("OUTPUT_DIR", "/output")
-    os.makedirs(output_dir, exist_ok=True)
-    with open(os.path.join(output_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(TEXT + "\n")
+def main() -> None:
+    out_dir = os.environ.get("OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "entry.txt"), "w") as f:
+        f.write(EXCUSE + "\n")
 
 
 if __name__ == "__main__":
